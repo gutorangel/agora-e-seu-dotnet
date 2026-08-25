@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: '/api',
+  apiUrl: 'https://agora-e-seu-dotnet.onrender.com/api',
 };
